@@ -2,60 +2,26 @@ package main
 
 import "fmt"
 
-type User struct {
-	Name    string
-	Rating  float64
-	Premium bool
-}
-
 func main() {
 
-	arr := [5]User{
-		{
-			Name:    "Andrei",
-			Rating:  6.5,
-			Premium: true,
-		},
+	arr := [5]int{45, 65, 54, 65, 58}
 
-		{
-			Name:    "Sergei",
-			Rating:  7.8,
-			Premium: false,
-		},
-
-		{
-			Name:    "Igor",
-			Rating:  6.7,
-			Premium: true,
-		},
-
-		{
-			Name:    "Petya",
-			Rating:  3.7,
-			Premium: true,
-		},
-
-		{
-			Name:    "Anton",
-			Rating:  5.1,
-			Premium: false,
-		},
-	}
+	fmt.Println(arr[0])
 
 	for index, value := range arr {
 		fmt.Println(index, value)
 
 	}
 
-	/*fmt.Println("Do")
+	fmt.Println("Do")
 	fmt.Println("----------")
 	for i := 0; i < len(arr); i++ {
 		fmt.Printf("%+v\n", arr[i])
 	}
 
 	for i := 0; i < len(arr); i++ {
-		if arr[i].Premium {
-			arr[i].Rating += 1.0
+		if arr[i] > 50 {
+			arr[i] += 1.0
 		}
 	}
 
@@ -65,5 +31,5 @@ func main() {
 	fmt.Println("----------")
 	for i := 0; i < len(arr); i++ {
 		fmt.Printf("%+v\n", arr[i])
-	}*/
+	}
 }
